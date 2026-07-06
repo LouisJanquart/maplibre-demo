@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MapLibre + Vite</title>
+    <style>
+      html,
+      body,
+      #app {
+        height: 100%;
+        margin: 0;
+      }
+      #map {
+        height: calc(100% - 56px);
+      }
+      .toolbar {
+        height: 56px;
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        padding: 0 0.75rem;
+        border-bottom: 1px solid #eee;
+      }
+      .toolbar button {
+        padding: 0.45rem 0.7rem;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        background: #fafafa;
+        cursor: pointer;
+      }
+      .toolbar button:hover {
+        background: #f0f0f0;
+      }
+      .status {
+        margin-left: auto;
+        font: 12px/1.2 system-ui, sans-serif;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="toolbar">
+        <button id="btnLight">Thème clair</button>
+        <button id="btnDark">Thème sombre</button>
+        <button id="btnPitch">Incliner</button>
+        <button id="btnReset">Reset vue</button>
+        <span class="status" id="status">ready</span>
+      </div>
+      <div id="map"></div>
+    </div>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
